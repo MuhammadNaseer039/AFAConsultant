@@ -42,7 +42,7 @@
 							<th scope="col">Date of Birth</th>
 							<th scope="col">Gender</th>
 							<th scope="col">Country</th>
-							<th scope="col">Image</th>
+							@* <th scope="col">Image</th> *@
 							<th scope="col" class="text-center">Action</th>
 						</tr>
 					</thead>
@@ -59,9 +59,9 @@
 								<td>@Job.Gender</td>
 								<td>@Job.Country</td>
 								 
-								<td>
+								@* <td>
 									<img src="~/images/@Job.PicUrl" alt="Job Image" style="max-width: 100px; max-height: 50px;" />
-								</td>
+								</td> *@
 								<td>
 									<a asp-page="JobApplicationDetail" class="edit" asp-route-id="@Job.Id"><i class="material-icons" title="View">&#xe8f4;</i></a>
 									<a asp-page-handler="Delete" asp-route-id="@Job.Id" class="delete"><i class="material-icons" title="Delete">&#xE872;</i></a>
